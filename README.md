@@ -12,6 +12,8 @@
 
 一个面向中文个人技术博客的 Agent Skill 与 Python 自动化程序。支持身份规则、RSS 选题、来源摘录写作、独立 AI 审核、历史去重、预算限制、Markdown 输出和 GitHub 仓库发布。
 
+原始动机是减少与 AI 协作开发时反复介绍个人身份、写作偏好、历史讨论与项目进展的工作，希望结合真实个人背景生成博客。当前实现读取身份与编辑规则、授权私人素材，并以 RSS 选题驱动写作审核；Codex 桌面端读取 ChatGPT 聊天仅完成手动可行性验证，尚未集成自动读取历史聊天、项目证据整合或完整个人记忆流程。验证范围见 [测试记录](docs/TESTING.md)。
+
 默认关闭发布。接入真实模型和博客前，请先完成 Dry Run；当前尚未完成真实模型与真实博客联调。
 
 ## 快速开始
@@ -102,10 +104,12 @@ Auto Blog Agent 负责写作、审核和发布，也是独立开源项目 [Workf
 
 在 `config.yaml` 的 `blog` 下设置 `format: tance-html`、`section: create` 或 `observe`、目标 `repository` 和 `branch`。站点需有 `_template-post.html`、栏目页和归档页。文章与导航写入同一次提交，同栏目同日使用固定路径。真实发布需要写作及审核模型、`AI_API_KEY` 和具备目标仓库 Contents 写权限的 `BLOG_TOKEN`，并设置 `enabled`。
 
-项目采用 MIT 许可，由 tance-mang 发起，OpenAI Codex 协作实现与验证。[GitHub Issues](https://github.com/tance-mang/auto-blog-agent/issues) · [QQ 邮箱](mailto:2123759705@qq.com) · [Gmail](mailto:tance.hub@gmail.com)
+项目采用 MIT 许可，由 tance-mang 发起，OpenAI Codex 协作实现与验证。[GitHub Issues](https://github.com/tance-mang/auto-blog-agent/issues) · [Gmail](mailto:tance.hub@gmail.com)
 
 测试范围与博客同步规则见 [测试与手动验证](docs/TESTING.md)。
 
 ## Recognition
 
 - [XERJ Corpus Hub Contributor · tance-mang](https://hub.xerj.org/contributors/tance-mang)
+
+开发者：芒（TANCE / tance-mang），个人独立开发，采用 AI 协作开发方式。GitHub：https://github.com/tance-mang · 个人主页：https://tance-mang.github.io/ · 商务合作：tance.hub@gmail.com。

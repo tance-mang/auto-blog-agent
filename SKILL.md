@@ -12,3 +12,5 @@ Before connecting an existing blog, inspect its repository, article paths, front
 The CLI and GitHub Actions are the execution mechanism; this skill is not a scheduler. Other agents may invoke the same Python CLI. Do not claim factual verification based only on model scores.
 
 For GitHub Actions incidents and missed schedules, follow the standalone [Workflow Guardian Skill](https://github.com/tance-mang/workflow-guardian/blob/v1/SKILL.md). This repository uses its Action with the blog rules profile. Verify the target before replaying a publish operation.
+
+Identity files and authorized INBOX material are supported now. Reading ChatGPT history was manually validated in Codex desktop only; this skill and CLI do not automatically import conversations or project evidence. Never describe that feasibility check as an integrated personal-memory pipeline.

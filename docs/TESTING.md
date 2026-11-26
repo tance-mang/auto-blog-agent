@@ -24,3 +24,9 @@
 在 Windows 上用博客仓库脚本 `node tools/gen-feeds.mjs` 和 `node tools/check_site.mjs` 检查本次文章发布。两条命令均成功，站点检查覆盖 31 个 HTML 页面、12 篇文章和 10 个项目，RSS 有 12 项，站点地图有 29 个地址。本次文章由编辑脚本提交，验证范围是站点结构与索引。
 
 [博客提交](https://github.com/tance-mang/tance-mang.github.io/commit/4b16ce946ad647c9f9f0480a6c75819ef043dfaf)
+
+## 2026-11-26（Asia/Shanghai）本地文档核对回归
+
+源码基线：153c019bcdbec8e00d6924feb7c75a7957ee9021，工作区仅有说明整理。Windows / bundled Python 3.12，临时测试依赖通过 sys.path 加载后用 runpy 执行等价命令 `python -m unittest discover -s tests -v`。实际结果：9 项通过，退出码 0。初次运行缺少依赖失败，补充临时依赖后重跑通过。
+
+本轮依赖未逐项锁定 requirements.txt 的版本（feedparser 6.0.14、PyYAML 6.0.4；pytest 9.2.0、Streamlit 1.67.0、pandas 3.1.1、SQLAlchemy 2.1.9），因此不代表锁定环境的完整复现。未调用真实模型、付费 API 或发布接口；未做安装包、跨端及全新安装验收。
