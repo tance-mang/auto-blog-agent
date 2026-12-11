@@ -36,3 +36,12 @@
 从授权的 ChatGPT 项目与备赛讨论整理三篇文章，手动编辑后发布。运行博客仓库 `node tools/gen-feeds.mjs` 和 `node tools/check_site.mjs` 均成功。检查结果为 35 个 HTML 页面、15 篇文章、10 个项目、8 条人工摘录、15 条 RSS 和 33 条站点地图地址。验证范围为静态结构与索引，未执行浏览器视觉验收。
 
 [博客提交](https://github.com/tance-mang/tance-mang.github.io/commit/090649a28571ac53b6ce8eb9ed756b78cb7946a0)
+
+
+## 2026-12-11 · 首页重构发布适配验证
+
+博客首页星芒重构经本地预览确认后发布。站点的文章模板和发布标记通过结构检查，Windows/Python 下运行 `tools/test_publish_contract.py`，AGENT_REPO 指向本次远端真实发布模块，9 项测试全部通过。模块取自本仓库提交 `f5b9dce7776ee2e9ea118185ac37625fc033f485`。
+
+博客 34 个实际页面返回 200，三个完整自动双向循环未捕获 pageerror。手机模拟视口无横向溢出，导航、滚动和减少动画已检查。详细性能和待验证范围见博客仓库 docs/stellar-morph.md。
+
+[博客提交](https://github.com/tance-mang/tance-mang.github.io/commit/8ae3bd0455d567ef77706d2ca34cd1edc270f5ed)
